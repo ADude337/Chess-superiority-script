@@ -25,7 +25,7 @@ inotifywait -m -e modify "${history}-wal" 2>/dev/null | while read -r _; do
     echo "Visited: $currentURL"
     lastURL="$currentURL"
     if [[ "$currentURL" == "https://lichess.org/"* ]]; then
-      firefox "~/Projects/Chess-superiority-script/gotham chess edit.webm" &
+      mpv ~/Projects/Chess-superiority-script/'gotham chess edit.webm'
     fi
 
   fi
